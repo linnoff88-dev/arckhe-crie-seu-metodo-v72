@@ -1,59 +1,48 @@
-# Crie seu mêÂ©todo
+[![arckhe-crie-seu-metodo-v72 — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-crie-seu-metodo-v72/)
 
-<div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="48" />
-  <p><strong>Arckhé AI</strong></p>
-</div>
+# Crie seu método
 
+**Se a próxima IA apaga seu trabalho, você estava polindo a ferramenta.** Pare de vender automação. Comece a vender método.
 
-**Se a prêÂ³xima IA apaga seu trabalho, vocêÂª estava polindo a ferramenta.** Pare de vender automaêÂ§êÂ£o. Comece a vender mêÂ©todo.
+Curso aberto e gratuito do ARCKHÉ AI em 7 aulas práticas, no formato ARCKHÉ AI Learning v7.2, em português, inglês e espanhol.
 
-Curso aberto e gratuito do ARCKHê AI em 7 aulas prêÂ¡ticas, no formato ARCKHê Learning v7.2, em portuguêÂªs, inglêÂªs e espanhol.
-
-- PT: https://linnoff88-dev.github.io/
-- EN: https://linnoff88-dev.github.io/
-- ES: https://linnoff88-dev.github.io/
+- PT: https://linnoff88-dev.github.io/arckhe-crie-seu-metodo-v72/
+- EN: https://linnoff88-dev.github.io/arckhe-crie-seu-metodo-v72/en/
+- ES: https://linnoff88-dev.github.io/arckhe-crie-seu-metodo-v72/es/
 
 ## As aulas
 
-1. **A empresa em 3 camadas:** vocêÂª coordena os agentes e os agentes atendem a equipe.
-2. **O assistente no chat:** a reuniêÂ£o vira tarefa e a compra espera o seu "Confirmar".
-3. **A orquestra de agentes:** um agente por funêÂ§êÂ£o, com contexto e regras escritas.
-4. **Tudo com pinêÂ§as:** o modelo de cada agente e a ferramenta que entra (ou nêÂ£o).
-5. **Onde estêÂ¡ o dinheiro:** o software virou commodity, o mêÂ©todo nêÂ£o.
-6. **Um êÂ¢ngulo do anêÂºncio ao vendedor:** congruêÂªncia e vender perguntando.
-7. **CritêÂ©rio humano:** o teste do modelo novo e os dados sensêÂ­veis do cliente.
+1. **A empresa em 3 camadas:** você coordena os agentes e os agentes atendem a equipe.
+2. **O assistente no chat:** a reunião vira tarefa e a compra espera o seu "Confirmar".
+3. **A orquestra de agentes:** um agente por função, com contexto e regras escritas.
+4. **Tudo com pinças:** o modelo de cada agente e a ferramenta que entra (ou não).
+5. **Onde está o dinheiro:** o software virou commodity, o método não.
+6. **Um ângulo do anúncio ao vendedor:** congruência e vender perguntando.
+7. **Critério humano:** o teste do modelo novo e os dados sensíveis do cliente.
 
-Cada aula tem diagrama clicêÂ¡vel, modelos para copiar, prêÂ¡tica com "pronto quando" e teste comentado. O progresso fica no seu navegador.
+Cada aula tem diagrama clicável, modelos para copiar, prática com "pronto quando" e teste comentado. O progresso fica no seu navegador.
 
 ## Como editar
 
-O conteêÂºdo fica em `conteudo/<lang>/`. NêÂ£o edite o HTML êÂ  mêÂ£o:
+O conteúdo fica em `conteudo/<lang>/`. Não edite o HTML à mão:
 
 ```bash
 python3 gerar.py && python3 gerar.py --lang en && python3 gerar.py --lang es
 python3 validar.py --links
 ```
 
-## Mais no ARCKHê AI
+## Mais no ARCKHÉ AI
 
-- [Ficha completa deste curso](https://www.ARCKHê AI/cursos/386-crie-seu-metodo-gestao-com-agentes-e-o-metodo-que-vale-mais-que-o-software/)
-- [Guia: como aprender inteligêÂªncia artificial](https://www.ARCKHê AI/aprender-inteligencia-artificial/)
-- [Todos os cursos](https://www.ARCKHê AI/cursos/)
+- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-crie-seu-metodo-v72/cursos/386-crie-seu-metodo-gestao-com-agentes-e-o-metodo-que-vale-mais-que-o-software/)
+- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-crie-seu-metodo-v72/aprender-inteligencia-artificial/)
+- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-crie-seu-metodo-v72/cursos/)
 
 ---
 
 ## English
 
-**If the next AI wipes out your work, you were polishing the tool.** A free 7-lesson ARCKHê AI course on running a company with agents and packaging a repeatable method: https://linnoff88-dev.github.io/
+**If the next AI wipes out your work, you were polishing the tool.** A free 7-lesson ARCKHÉ AI course on running a company with agents and packaging a repeatable method: https://linnoff88-dev.github.io/arckhe-crie-seu-metodo-v72/en/
 
-## EspaêÂ±ol
+## Español
 
-**Si la prêÂ³xima IA borra tu trabajo, estabas puliendo la herramienta.** Curso gratuito de ARCKHê AI en 7 clases para gestionar la empresa con agentes y empaquetar un mêÂ©todo repetible: https://linnoff88-dev.github.io/
-
----
-
-<div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="32" />
-  <p><strong>Arckhé AI</strong></p>
-</div>
+**Si la próxima IA borra tu trabajo, estabas puliendo la herramienta.** Curso gratuito de ARCKHÉ AI en 7 clases para gestionar la empresa con agentes y empaquetar un método repetible: https://linnoff88-dev.github.io/arckhe-crie-seu-metodo-v72/es/

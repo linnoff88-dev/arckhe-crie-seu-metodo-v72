@@ -3,14 +3,14 @@
 :root{
   --bg:#1c1c1f;--bg2:#222226;--card:#26262b;--card2:#2a2a30;--line:#33333a;--line2:#3f3f47;--line3:#55555f;
   --txt:#f3efe7;--txt2:#d9d4ca;--mut:#a7a196;--mut2:#7f7a72;
-  --amb:#E9B949;--amb2:#F2CF79;--amb-ink:#1b1408;--amb-a:rgba(233,185,73,.12);--amb-b:rgba(233,185,73,.45);
-  --amb-t:#E9B949;--amb-t-h:#F2CF79;
+  --amb:#6C67BD;--amb2:#AA85B1;--amb-ink:#0a0a14;--amb-a:rgba(233,185,73,.12);--amb-b:rgba(233,185,73,.45);
+  --amb-t:#6C67BD;--amb-t-h:#AA85B1;
   --sf1:#222226;--sf2:#2c2c32;--pn1:transparent;--pn2:transparent;--topo-bg:rgba(28,28,31,.94);
   --serif:"Fraunces",Georgia,"Times New Roman",serif;--max:1160px}
 html[data-tema="papel"]{
   --bg:#F6F1E7;--bg2:#EFE8DA;--card:#FFFDF8;--card2:#FBF7EE;--line:#E3DACA;--line2:#D2C6B1;--line3:#B7A98F;
   --txt:#1d1a16;--txt2:#38322a;--mut:#62594b;--mut2:#7d7362;
-  --amb:#E2B13C;--amb-ink:#1b1408;--amb-a:rgba(226,177,60,.16);--amb-b:rgba(160,112,10,.45);
+  --amb:#E2B13C;--amb-ink:#0a0a14;--amb-a:rgba(226,177,60,.16);--amb-b:rgba(160,112,10,.45);
   --amb-t:#7a5a12;--amb-t-h:#5f450b;--amb2:#7a5a12;
   --sf1:#FBF7EE;--sf2:#EFE6D4;--topo-bg:rgba(246,241,231,.95)}
 body{font-size:17px}
@@ -261,8 +261,8 @@ a.es-aula:hover{color:var(--amb-t)}
 .idiomas{display:inline-flex;align-items:center;gap:0;margin-left:8px;border:1px solid var(--line2);border-radius:999px;padding:2px}
 .idiomas a{font:600 11.5px var(--inter);letter-spacing:.04em;color:var(--txt2);text-decoration:none;padding:5px 8px;border-radius:999px;line-height:1}
 .idiomas a:hover{color:var(--txt)}
-.idiomas a.on{background:var(--amb,#FACC15);color:#0c0c10}
-html[data-tema="papel"] .idiomas a.on{background:#FACC15;color:#0c0c10}
+.idiomas a.on{background:var(--amb,#6C67BD);color:#0a0a14}
+html[data-tema="papel"] .idiomas a.on{background:#6C67BD;color:#0a0a14}
 @media (max-width:560px){.idiomas{margin-left:4px}.idiomas a{padding:5px 6px;font-size:11px}}
 /* nome do curso encurta com reticêÂªncias em vez de passar por baixo do seletor de idioma */
 .topo .esq{flex:1 1 auto}.topo .dir{flex:0 0 auto}

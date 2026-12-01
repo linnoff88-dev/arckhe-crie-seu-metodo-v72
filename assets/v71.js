@@ -56,7 +56,7 @@
   function tema(t) {
     if (t === "papel") document.documentElement.setAttribute("data-tema", "papel"); else document.documentElement.removeAttribute("data-tema");
     document.querySelectorAll("[data-tema]").forEach(function (b) { if (b.tagName === "BUTTON") b.setAttribute("aria-pressed", b.getAttribute("data-tema") === t ? "true" : "false"); });
-    var m = document.querySelector('meta[name="theme-color"]'); if (m) m.setAttribute("content", t === "papel" ? "#F7F3EA" : "#0c0c10");
+    var m = document.querySelector('meta[name="theme-color"]'); if (m) m.setAttribute("content", t === "papel" ? "#F7F3EA" : "#0a0a14");
   }
   tema(ler("tema", "escuro"));
   document.querySelectorAll("button[data-tema]").forEach(function (b) { b.addEventListener("click", function () { var t = b.getAttribute("data-tema"); tema(t); gravar("tema", t); }); });

@@ -1,10 +1,10 @@
 /* ARCKHê Learning v7.1 ê¢â¬â layout do mock "Agentes de IA na PrêÂ¡tica" + didêÂ¡tica v7 */
 :root{
-  --bg:#0c0c10;--bg2:#101016;--card:#16161e;--card2:#1b1b24;--line:#272730;--line2:#34343f;
-  --txt:#e9e9ee;--mut:#9a9aa6;--mut2:#71717c;
-  --amb:#FACC15;--amb2:#fde68a;--amb-ink:#1a1206;--amb-a:rgba(250,204,21,.10);--amb-b:rgba(250,204,21,.32);
-  --ok:#4ade80;--ok-a:rgba(74,222,128,.10);--bad:#f87171;--bad-a:rgba(248,113,113,.10);--sky:#38bdf8;--sky-h:#7dd3fc;--pro:#cbd5e1;--pro-h:#f1f5f9;
-  --txt2:#d4d4db;--line3:#4a4a56;--sf1:#121219;--sf2:#20202a;--pn1:#14141c;--pn2:#111117;--topo-bg:rgba(12,12,16,.94);--amb-t:#FACC15;--amb-t-h:#fde047;--sombra:#000;
+  --bg:#0a0a14;--bg2:#101016;--card:#1a1a2e;--card2:#1b1b24;--line:#26263a;--line2:#34343f;
+  --txt:#e8e6e0;--mut:#9a97a8;--mut2:#71717c;
+  --amb:#6C67BD;--amb2:#AA85B1;--amb-ink:#0a0a14;--amb-a:rgba(250,204,21,.10);--amb-b:rgba(250,204,21,.32);
+  --ok:#4ade80;--ok-a:rgba(74,222,128,.10);--bad:#f87171;--bad-a:rgba(248,113,113,.10);--sky:#697B93;--sky-h:#7dd3fc;--pro:#cbd5e1;--pro-h:#f1f5f9;
+  --txt2:#d4d4db;--line3:#4a4a56;--sf1:#121219;--sf2:#20202a;--pn1:#14141c;--pn2:#111117;--topo-bg:rgba(12,12,16,.94);--amb-t:#6C67BD;--amb-t-h:#fde047;--sombra:#000;
   --side:288px;--top:60px;--max:1180px;--r:14px;
   --sora:"Sora",ui-sans-serif,system-ui,sans-serif;--inter:"Inter",ui-sans-serif,system-ui,sans-serif;--mono:"JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,monospace;
 }
@@ -48,31 +48,31 @@ code{font-family:var(--mono);font-size:.88em;background:var(--sf2);border:1px so
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
 
 
-/* tema papel claro (regra ARCKHê: no fundo claro o amarelo nunca êÂ© letra; sêÂ³ preenchimento; links #854d0e) */
+/* tema papel claro (regra ARCKHê: no fundo claro o amarelo nunca êÂ© letra; sêÂ³ preenchimento; links #6C67BD) */
 html[data-tema="papel"]{
   --bg:#F7F3EA;--bg2:#EFE8DA;--card:#FFFFFF;--card2:#FBF8F2;--line:#E2D9C8;--line2:#D3C8B4;--line3:#B9AC95;
   --txt:#221E18;--txt2:#3A342B;--mut:#5E5546;--mut2:#7A705F;
-  --amb-t:#854d0e;--amb-t-h:#713f12;--amb2:#854d0e;--amb-a:rgba(250,204,21,.18);--amb-b:rgba(161,98,7,.45);
+  --amb-t:#6C67BD;--amb-t-h:#713f12;--amb2:#6C67BD;--amb-a:rgba(250,204,21,.18);--amb-b:rgba(161,98,7,.45);
   --ok:#0E6B55;--ok-a:rgba(14,107,85,.08);--bad:#A83426;--bad-a:rgba(168,52,38,.07);
-  --sky:#0369a1;--sky-h:#075985;--pro:#b45309;--pro-h:#92400e;
+  --sky:#697B93;--sky-h:#075985;--pro:#b45309;--pro-h:#6C67BD;
   --sf1:#FBF8F2;--sf2:#F1EADD;--pn1:#FFFFFF;--pn2:#FBF8F2;--topo-bg:rgba(247,243,234,.94);--sombra:rgba(60,45,20,.35);
   color-scheme:light}
-html[data-tema="papel"] a{text-decoration-color:#FACC15;text-decoration-thickness:2px}
-html[data-tema="papel"] .num{background:#FACC15;color:#1a1206;border-color:#EAB308;box-shadow:0 0 0 5px rgba(250,204,21,.22)}
-html[data-tema="papel"] .objetivo{background:#FEF9C3;border-left-color:#EAB308}
-html[data-tema="papel"] .objetivo b,html[data-tema="papel"] .dg-detalhe b{color:var(--txt);background:linear-gradient(transparent 55%,#FACC15 55%)}
-html[data-tema="papel"] .nesta li .ic,html[data-tema="papel"] .dg-no .cab .ic{background:#FEF9C3;border-color:#EAB308;color:#1a1206}
-html[data-tema="papel"] .dg-no.forte{background:linear-gradient(180deg,#FEF9C3,#fff 65%);border-color:#EAB308}
-html[data-tema="papel"] .dg-no.forte .cab .ic{background:#FACC15}
-html[data-tema="papel"] .dg-seta{color:#A16207}
-html[data-tema="papel"] .dg-no li .ico{color:#A16207}
-html[data-tema="papel"] .btn:not(.cheio):not(.neutro){color:#1a1206;background:#FEF9C3;border-color:#EAB308}
-html[data-tema="papel"] .lista-aulas a.atual{background:#FEF9C3;border-color:#EAB308}
-html[data-tema="papel"] .tlink.on,html[data-tema="papel"] .tlink:hover{color:#1a1206;background:#FEF9C3}
-html[data-tema="papel"] .ptab[aria-selected="true"] .pn{background:#1a1206;color:#FACC15}
+html[data-tema="papel"] a{text-decoration-color:#6C67BD;text-decoration-thickness:2px}
+html[data-tema="papel"] .num{background:#6C67BD;color:#0a0a14;border-color:#6C67BD;box-shadow:0 0 0 5px rgba(250,204,21,.22)}
+html[data-tema="papel"] .objetivo{background:#6C67BD;border-left-color:#6C67BD}
+html[data-tema="papel"] .objetivo b,html[data-tema="papel"] .dg-detalhe b{color:var(--txt);background:linear-gradient(transparent 55%,#6C67BD 55%)}
+html[data-tema="papel"] .nesta li .ic,html[data-tema="papel"] .dg-no .cab .ic{background:#6C67BD;border-color:#6C67BD;color:#0a0a14}
+html[data-tema="papel"] .dg-no.forte{background:linear-gradient(180deg,#6C67BD,#fff 65%);border-color:#6C67BD}
+html[data-tema="papel"] .dg-no.forte .cab .ic{background:#6C67BD}
+html[data-tema="papel"] .dg-seta{color:#6C67BD}
+html[data-tema="papel"] .dg-no li .ico{color:#6C67BD}
+html[data-tema="papel"] .btn:not(.cheio):not(.neutro){color:#0a0a14;background:#6C67BD;border-color:#6C67BD}
+html[data-tema="papel"] .lista-aulas a.atual{background:#6C67BD;border-color:#6C67BD}
+html[data-tema="papel"] .tlink.on,html[data-tema="papel"] .tlink:hover{color:#0a0a14;background:#6C67BD}
+html[data-tema="papel"] .ptab[aria-selected="true"] .pn{background:#0a0a14;color:#6C67BD}
 html[data-tema="papel"] .hero .banner,html[data-tema="papel"] .lado{box-shadow:none}
 /* blocos de cêÂ³digo ficam escuros nos dois temas */
-.cod,.sim-log{--line:#272730;--line2:#34343f;--mut:#9a9aa6;--txt:#e9e9ee;--card:#16161e;--ok:#4ade80;--amb2:#fde68a}
+.cod,.sim-log{--line:#26263a;--line2:#34343f;--mut:#9a97a8;--txt:#e8e6e0;--card:#1a1a2e;--ok:#4ade80;--amb2:#AA85B1}
 
 /* casca */
 .casca{display:grid;grid-template-columns:var(--side) minmax(0,1fr);min-height:calc(100vh - var(--top))}
@@ -178,7 +178,7 @@ h1{margin:0;font:800 clamp(30px,4vw,46px)/1.12 var(--sora);letter-spacing:-.02em
 .cods.um{grid-template-columns:1fr}
 .cod{border:1px solid var(--line);border-radius:12px;background:#0f0f15;overflow:hidden}
 .cod+.cod{margin-top:14px}
-.cod-cab{display:flex;align-items:center;gap:10px;padding:9px 12px;border-bottom:1px solid var(--line);background:#14141b;font-size:13.5px;color:var(--mut)}
+.cod-cab{display:flex;align-items:center;gap:10px;padding:9px 12px;border-bottom:1px solid var(--line);background:#14141f;font-size:13.5px;color:var(--mut)}
 .cod-cab b{color:var(--txt);font-weight:600}
 .copiar{margin-left:auto;display:inline-flex;gap:6px;align-items:center;border:1px solid var(--line2);background:var(--card);color:var(--txt);border-radius:8px;padding:5px 10px;font:600 12.5px var(--inter);cursor:pointer}
 .copiar.ok{border-color:var(--ok);color:var(--ok)}
