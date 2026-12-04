@@ -1,6 +1,6 @@
-/* ARCKHê Learning v7.2 ê¢â¬â camada por cima do v71.js (nêÂ£o altera o comportamento dele) */
+/* ARCKHê Learning v7.2 — camada por cima do v71.js (não altera o comportamento dele) */
 (function () {
-  /* sol/lua: atalho de um clique que usa os mesmos botêÂµes de tema do Aa (mesma gravaêÂ§êÂ£o) */
+  /* sol/lua: atalho de um clique que usa os mesmos botões de tema do Aa (mesma gravação) */
   var tb = document.querySelector(".tema-btn");
   if (tb) tb.addEventListener("click", function () {
     var claro = document.documentElement.getAttribute("data-tema") === "papel";
@@ -8,7 +8,7 @@
     if (alvo) alvo.click();
   });
 
-  /* pontos de progresso: espelham as aulas concluêÂ­das da lista lateral */
+  /* pontos de progresso: espelham as aulas concluídas da lista lateral */
   function pontos() {
     document.querySelectorAll(".pontos .pt").forEach(function (p) {
       var l = document.querySelector('.lista-aulas a[data-slug="' + p.getAttribute("data-slug") + '"]');
@@ -23,7 +23,7 @@
   var lista = document.querySelector(".lista-aulas");
   if (lista && window.MutationObserver) new MutationObserver(pontos).observe(lista, { subtree: true, attributes: true, attributeFilter: ["class"] });
 
-  /* têÂ­tulo preso do diagrama: aparece quando o têÂ­tulo da seêÂ§êÂ£o sai pelo alto */
+  /* título preso do diagrama: aparece quando o título da seção sai pelo alto */
   document.querySelectorAll(".scrolly").forEach(function (sc) {
     var sec = sc.closest(".secao"), h = sec && sec.querySelector(".sec-cab h2");
     if (!h || !sc.querySelector(".sc-tit")) return;
@@ -36,8 +36,8 @@
   });
 })();
 
-/* Seu estudo: anotaêÂ§êÂµes no texto, desempenho nos testes e cêÂ³pia dos dados ê¢â¬â tudo no navegador (localStorage).
-   Nenhum texto visêÂ­vel fica aqui: vem de #estudo-dados (curso.json ê¢â â ui.estudo). Texto do aluno sêÂ³ por textContent. */
+/* Seu estudo: anotações no texto, desempenho nos testes e cópia dos dados — tudo no navegador (localStorage).
+   Nenhum texto visível fica aqui: vem de #estudo-dados (curso.json → ui.estudo). Texto do aluno só por textContent. */
 (function () {
   "use strict";
   var fonte = document.getElementById("estudo-dados");
@@ -52,10 +52,10 @@
   var marcaTopo = document.querySelector(".topo .marca");
   var RAIZ = marcaTopo ? marcaTopo.getAttribute("href").replace(/index\.html$/, "") : "";
   function el(tag, cls, txt) { var e = document.createElement(tag); if (cls) e.className = cls; if (txt != null) e.textContent = txt; return e; }
-  function corta(t, n) { t = (t || "").replace(/\s+/g, " ").trim(); return t.length > n ? t.slice(0, n - 1) + "ê¢â¬Â¦" : t; }
+  function corta(t, n) { t = (t || "").replace(/\s+/g, " ").trim(); return t.length > n ? t.slice(0, n - 1) + "…" : t; }
   function link(slug, hash) { return RAIZ + "aulas/" + slug + "/index.html" + (hash ? "#" + hash : ""); }
 
-  /* ---------- anotaêÂ§êÂµes ---------- */
+  /* ---------- anotações ---------- */
   var SEL = ".aula-hero .lead, .nesta2 li > span,.nesta2 .objetivo, .secao .texto p, .pcorpo p, .exc p, .resumo > div, .q-p, .sc-passo h3, .sc-passo p, .dg-legenda";
   var lista = [];
   function blocoReal(id) {
@@ -65,7 +65,7 @@
   }
   function blocosReais() { return Array.prototype.filter.call(document.querySelectorAll("[data-bloco]"), function (b) { return !b.closest(".sc-cap"); }); }
   function offset(b, no, off) { var r = document.createRange(); r.selectNodeContents(b); try { r.setEnd(no, off); } catch (e) { return -1; } return r.toString().length; }
-  /* envolve [ini,fim) do texto do bloco em <mark>, pedaêÂ§o por pedaêÂ§o (nunca surroundContents, nunca marca dentro de marca) */
+  /* envolve [ini,fim) do texto do bloco em <mark>, pedaço por pedaço (nunca surroundContents, nunca marca dentro de marca) */
   function envolve(b, ini, fim, rec) {
     var w = document.createTreeWalker(b, NodeFilter.SHOW_TEXT), pos = 0, alvos = [], n;
     while ((n = w.nextNode())) {
@@ -102,7 +102,7 @@
     gravar("notas", n);
     pintaNotas();
   }
-  /* no desktop o texto da etapa êÂ© lido na legenda do painel fixo (cêÂ³pia da etapa): recopia para mostrar as marcas */
+  /* no desktop o texto da etapa é lido na legenda do painel fixo (cópia da etapa): recopia para mostrar as marcas */
   function refrescaCaps() {
     document.querySelectorAll(".scrolly.fixo").forEach(function (sc) {
       var p = sc.querySelector(".sc-passo.ativo"), cap = sc.querySelector(".sc-cap");
@@ -220,7 +220,7 @@
     lista = (ler("notas", {})[AULA] || []).filter(function (r) { return r && r.id && typeof r.quote === "string"; });
     lista.forEach(function (r) { r.nota = typeof r.nota === "string" && r.nota ? r.nota : null; aplica(r); });
     refrescaCaps();
-    /* mouse: mostra ao soltar; toque (alêÂ§as de seleêÂ§êÂ£o do celular): espera a seleêÂ§êÂ£o parar de mudar */
+    /* mouse: mostra ao soltar; toque (alças de seleção do celular): espera a seleção parar de mudar */
     var espera = null;
     document.addEventListener("selectionchange", function () { clearTimeout(espera); espera = setTimeout(mostraBarra, 350); });
     document.addEventListener("mouseup", function (e) { if (barra.contains(e.target) || pop.contains(e.target)) return; setTimeout(mostraBarra, 10); });
@@ -232,7 +232,7 @@
       if (!pop.hidden) fecha();
     });
     addEventListener("scroll", function () { if (!barra.hidden && selAtual && selAtual.r) posiciona(barra, selAtual.r.getBoundingClientRect()); }, { passive: true });
-    /* link da gaveta: aula/#nota-<id> leva atêÂ© a marca */
+    /* link da gaveta: aula/#nota-<id> leva até a marca */
     var irNota = function () {
       var h = decodeURIComponent(location.hash || "");
       if (h.indexOf("#nota-") !== 0) return;
@@ -270,7 +270,7 @@
       rodada = { tipo: rodada.tipo, res: {} };
       pintaDesempenho();
     };
-    /* escuta por delegaêÂ§êÂ£o: roda depois dos botêÂµes do v71.js, que jêÂ¡ trataram o clique */
+    /* escuta por delegação: roda depois dos botões do v71.js, que já trataram o clique */
     qz.addEventListener("click", function (e) {
       var op = e.target.closest(".q-op");
       if (op) { var k = itens.indexOf(op.closest(".q-item")); if (k >= 0 && !(k in rodada.res)) rodada.res[k] = op.getAttribute("data-certa") === "1"; return; }
@@ -294,7 +294,7 @@
       if (!r || !r.ultima) { li.appendChild(el("span", "es-sub", T.nao_fez)); ul.appendChild(li); return; }
       feitos++;
       var melhor = r.melhor || r.ultima;
-      li.appendChild(el("span", "es-sub", T.ultimo + " " + r.ultima.a + "/" + r.ultima.n + " êÂ· " + T.melhor + " " + melhor.a + "/" + melhor.n + " êÂ· " + r.tent + " " + (r.tent === 1 ? T.tentativa : T.tentativas)));
+      li.appendChild(el("span", "es-sub", T.ultimo + " " + r.ultima.a + "/" + r.ultima.n + " · " + T.melhor + " " + melhor.a + "/" + melhor.n + " · " + r.tent + " " + (r.tent === 1 ? T.tentativa : T.tentativas)));
       var err = (r.erradas || []).filter(function (k) { return a.quiz.perguntas[k]; });
       if (!err.length) li.appendChild(el("span", "es-ok", T.tudo_certo));
       else {
@@ -306,7 +306,7 @@
           ol.appendChild(x);
         });
         li.appendChild(ol);
-        var ir = el("a", "es-link", T.ir_teste + " ê¢â â"); ir.href = link(a.slug, a.quiz.sec); li.appendChild(ir);
+        var ir = el("a", "es-link", T.ir_teste + " →"); ir.href = link(a.slug, a.quiz.sec); li.appendChild(ir);
       }
       ul.appendChild(li);
     });
@@ -356,7 +356,7 @@
       var id = atual ? atual.id : "";
       if (id === ultimoSec) return;
       ultimoSec = id;
-      var h = atual && atual.querySelector("h2"), tit = h ? h.textContent.replace(/^\s*\d+\s*êÂ·\s*/, "").trim() : "";
+      var h = atual && atual.querySelector("h2"), tit = h ? h.textContent.replace(/^\s*\d+\s*·\s*/, "").trim() : "";
       gravar("jornada", { aula: AULA, sec: id, t: tit, ts: Date.now() });
     };
     addEventListener("scroll", function () { if (!jPedido) { jPedido = true; setTimeout(marcaOnde, 800); } }, { passive: true });
@@ -371,14 +371,14 @@
     var j = ler("jornada", null), a = j && aulaDe(j.aula), lk = el("a", "es-cont-link");
     if (a) {
       lk.href = link(a.slug, j.sec);
-      lk.appendChild(el("small", null, T.continuar + " êÂ· " + quando(j.ts)));
-      lk.appendChild(el("b", null, a.num + ". " + a.t + (j.t ? " êÂ· " + j.t : "")));
+      lk.appendChild(el("small", null, T.continuar + " · " + quando(j.ts)));
+      lk.appendChild(el("b", null, a.num + ". " + a.t + (j.t ? " · " + j.t : "")));
     } else {
       lk.href = link(D.aulas[0].slug);
       lk.appendChild(el("b", null, T.comecar));
     }
     box.appendChild(lk);
-    /* pêÂ¡gina inicial: o botêÂ£o principal leva para onde parei */
+    /* página inicial: o botão principal leva para onde parei */
     var cta = document.querySelector("body.inicio .ini-acoes .comecar");
     if (cta && a) {
       cta.href = link(a.slug, j.sec);
@@ -412,7 +412,7 @@
     setTimeout(function () { URL.revokeObjectURL(a.href); a.remove(); }, 500);
     aviso(T.export_ok);
   });
-  /* carregar soma com o que existe (nada êÂ© apagado) */
+  /* carregar soma com o que existe (nada é apagado) */
   function mescla(d) {
     var n = 0;
     Object.keys(d).forEach(function (k) {

@@ -33,9 +33,9 @@ python3 validar.py --links
 
 ## Mais no ARCKHÉ AI
 
-- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-crie-seu-metodo-v72/cursos/386-crie-seu-metodo-gestao-com-agentes-e-o-metodo-que-vale-mais-que-o-software/)
-- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-crie-seu-metodo-v72/aprender-inteligencia-artificial/)
-- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-crie-seu-metodo-v72/cursos/)
+- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-crie-seu-metodo-v72/)
+- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-crie-seu-metodo-v72/)
+- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-crie-seu-metodo-v72/)
 
 ---
 
