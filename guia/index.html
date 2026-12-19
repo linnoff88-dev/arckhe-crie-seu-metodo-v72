@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<script> (function () {
+    try {
+      var html = document.documentElement;
+      var DEF = { theme: 'papel', font: 'serif', fontScale: 100, lineWidth: 66 };
+      var p = clone(DEF);
+      function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
+      try {
+        var raw = localStorage.getItem('arckhe.prefs');
+        if (raw) {
+          var parsed = JSON.parse(raw);
+          if (parsed && typeof parsed === 'object') {
+            for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k];
+          }
+        }
+      } catch (e) { p = clone(DEF); }
+      var THEMES = { 'papel': { attr: 'papel', cs: 'light' }, 'sepia': { attr: 'sepia', cs: 'light' }, 'escuro': { attr: 'escuro', cs: 'dark' }, 'dark': { attr: 'escuro', cs: 'dark' } };
+      var t = THEMES[p.theme] || THEMES['papel'];
+      html.setAttribute('data-theme', t.attr);
+      html.style.colorScheme = t.cs;
+      var font = (p.font === 'sans' || p.font === 'hyperlegible') ? p.font : 'serif';
+      html.setAttribute('data-font', font);
+      var s = html.style;
+      var scale = (+p.fontScale || 100);
+      s.setProperty('--fontscale', scale + '%');
+      html.setAttribute('data-fontscale', String(scale));
+      var lw = (+p.lineWidth || 66);
+      s.setProperty('--measure', lw + 'ch');
+      html.setAttribute('data-line-width', lw <= 62 ? 'estreito' : (lw >= 70 ? 'largo' : 'medio'));
+    } catch (err) {
+      try { document.documentElement.setAttribute('data-theme', 'papel'); document.documentElement.style.colorScheme = 'light'; } catch (e) {}
+    }
+  })(); </script>
+<link rel="icon" href="https://linnoff88-dev.github.io/arckhe-crie-seu-metodo-v72/capa/favicon.ico" type="image/x-icon">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Crie seu método | ARCKHÉ AI</title><meta name="description" content="Curso de 7 aulas para criar e vender seu próprio método de IA.">
+<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-crie-seu-metodo-v72/guia/"><link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-crie-seu-metodo-v72/guia/en/"><link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-crie-seu-metodo-v72/guia/es/">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&family=Atkinson+Hyperlegible&display=swap" rel="stylesheet">
+<style>:root{--bg:#0c0c10;--bg2:#14141b;--card:#16161e;--line:#272730;--txt:#e9e9ee;--mut:#9a9aa6;--amb:#6C67BD;--amb2:#aa85b1;--sky:#697B93;color-scheme:dark}body.light{--bg:#f6f7f9;--bg2:#eceef2;--card:#ffffff;--line:#e1e3ea;--txt:#1a1a22;--mut:#5b5b68;--amb:#b9791d;--amb2:#6C67BD;--sky:#697B93;color-scheme:light}body.light .hero .glow{opacity:.5}body.light pre{background:#0e0e14;color:#d6d6e0}body.light pre .c{color:#8a8a98}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--txt);font:16px/1.65 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}h1,h2,h3{font-family:Sora,sans-serif;line-height:1.15;margin:0}a{color:var(--amb);text-decoration:none}code,pre{font-family:"JetBrains Mono",monospace}.wrap{max-width:1160px;margin:0 auto;padding:0 22px}.mut{color:var(--mut)}.amb{color:var(--amb)}.chip{display:inline-block;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--amb);font-weight:600;font-family:Sora}nav{position:sticky;top:0;z-index:30;backdrop-filter:blur(12px);background:rgba(12,12,16,.78);border-bottom:1px solid var(--line)}nav .wrap{display:flex;align-items:center;gap:22px;height:60px}nav .brand{display:flex;align-items:center;gap:8px;font-family:Sora;font-weight:800;letter-spacing:-.02em;color:var(--amb)}nav .brand .emoji{font-size:1.25rem}nav .sep{color:var(--mut);opacity:.45}nav .arckhe{color:var(--sky);font-weight:600;font-size:.88rem;font-family:Sora}nav .arckhe:hover{filter:brightness(1.15)}nav .brandlinks{display:inline-flex;align-items:center;gap:6px}nav .links{margin-left:auto;display:flex;align-items:center;gap:20px;font-size:.92rem}nav .links a.sec{color:var(--mut)}nav .links a.sec:hover{color:var(--txt)}.lang{display:inline-flex;gap:2px;font-family:Sora;font-size:.78rem}.lang a{color:var(--mut);padding:.2em .45em;border-radius:6px}.lang a.on{color:var(--amb);background:rgba(108,103,189,.12)}.tgl{background:var(--bg2);border:1px solid var(--line);color:var(--txt);width:38px;height:38px;border-radius:10px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;font-size:1.05rem}.tgl:hover{border-color:var(--amb)}.btn{display:inline-block;background:var(--amb);color:#0a0a14;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}.btn.ghost{background:0 0;color:var(--txt);border:1px solid var(--line)}@media(max-width:760px){nav .links a.sec{display:none}}@media(max-width:520px){nav .wrap{gap:8px;padding:8px 14px;height:auto;flex-wrap:wrap}nav .links{gap:8px;margin-left:0;width:100%;justify-content:space-between}nav .btn{padding:.45em .7em;font-size:.82rem}.tgl{width:34px;height:34px}}.hero{position:relative;overflow:hidden;border-bottom:1px solid var(--line)}.hero .glow{position:absolute;inset:-40% -20% auto auto;width:70%;height:600px;background:radial-gradient(closest-side,rgba(108,103,189,.22),transparent 70%);pointer-events:none}.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;padding:74px 22px}.hero h1{font-size:clamp(2.2rem,5vw,3.5rem);font-weight:800;letter-spacing:-.025em}.hero p.lead{font-size:1.18rem;color:var(--mut);margin:1.1em 0 1.6em;max-width:34ch}.hero .cta{display:flex;gap:12px;flex-wrap:wrap}.hero figure{margin:0;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000}.hero figure img{width:100%;display:block}@media(max-width:780px){.hero .wrap{grid-template-columns:1fr;padding:48px 22px}}section{padding:62px 0;border-bottom:1px solid var(--line)}section h2{font-size:clamp(1.5rem,3.4vw,2.1rem);font-weight:800;letter-spacing:-.02em}section .sub{color:var(--mut);margin:.6em 0 2em;max-width:62ch}.grid{display:grid;gap:16px}.g3{grid-template-columns:repeat(3,1fr)}.g4{grid-template-columns:repeat(4,1fr)}.g2{grid-template-columns:repeat(2,1fr)}@media(max-width:820px){.g3,.g4{grid-template-columns:1fr 1fr}}@media(max-width:540px){.g2,.g3,.g4{grid-template-columns:1fr}}.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}.card h3{font-size:1.05rem;margin-bottom:.4em}.card p{color:var(--mut);font-size:.92rem;margin:0}.num{display:inline-flex;width:30px;height:30px;align-items:center;justify-content:center;border-radius:8px;background:rgba(108,103,189,.14);color:var(--amb);font-family:Sora;font-weight:800;font-size:.9rem;margin-bottom:.7em}.flow{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:10px}.flow span{background:var(--bg2);border:1px solid var(--line);border-radius:999px;padding:.45em .9em;font-size:.85rem;font-family:Sora;font-weight:600}.flow .arr{color:var(--amb);border:none;background:0 0;padding:0 .1em}pre{background:#0a0a0e;border:1px solid var(--line);border-radius:12px;padding:16px 18px;overflow:auto;font-size:.86rem;line-height:1.6;color:#d6d6e0}pre .c{color:#6f6f7c}pre .k{color:var(--amb2)}pre .s{color:#9ece6a}.step{display:grid;grid-template-columns:46px minmax(0,1fr);gap:16px;margin-bottom:26px}.card,.step>div{min-width:0}li code,p code,td code{overflow-wrap:anywhere}.step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#0a0a14;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}.step h3{font-size:1.12rem;margin-bottom:.3em}.step p{color:var(--mut);margin:.2em 0 .7em}.ex{display:grid;grid-template-columns:1fr 1fr;gap:18px}@media(max-width:680px){.ex{grid-template-columns:1fr}}.ex figure{margin:0;border-radius:14px;overflow:hidden;border:1px solid var(--line)}.ex figure img{width:100%;display:block}.ex figcaption{padding:12px 14px;font-size:.88rem;color:var(--mut);background:var(--card)}.phase{display:flex;gap:14px;padding:16px 0;border-bottom:1px solid var(--line)}.phase:last-child{border:none}.phase .tag{flex:0 0 92px;font-family:Sora;font-weight:800;color:var(--amb)}.phase .d strong{display:block;margin-bottom:.2em}.phase .d span{color:var(--mut);font-size:.92rem}footer{padding:46px 0;text-align:center;color:var(--mut);font-size:.9rem}.pill{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:.3em .8em;font-size:.78rem;color:var(--mut);margin:0 4px}/* arckhe-reading-controls */html[data-theme=papel]{--bg:#F7F4EC;--bg2:#EFEAD9;--card:#FFFFFF;--line:#E2DACB;--txt:#23201A;--mut:#6B6459;--amb:#6C67BD;--amb2:#AA85B1;--sky:#697B93}html[data-theme=sepia]{--bg:#F1E9D8;--bg2:#E9DFC8;--card:#FBF6E9;--line:#D9CBAE;--txt:#332A1C;--mut:#7C6A50;--amb:#6C67BD;--amb2:#AA85B1;--sky:#5A6E82}html[data-font=sans]{--serif:var(--sans)}html[data-font=hyperlegible]{--serif:"Atkinson Hyperlegible",system-ui,sans-serif;--sans:"Atkinson Hyperlegible",system-ui,sans-serif}html[data-fontscale="112"]{zoom:1.12}html[data-fontscale="125"]{zoom:1.25}html[data-fontscale="90"]{zoom:.9}html[data-line-width="62"],html[data-line-width=estreito]{--read:54ch}html[data-line-width="70"],html[data-line-width=largo]{--read:66ch}.rc-panel{position:fixed;left:14px;bottom:14px;z-index:9998;display:flex;flex-wrap:wrap;gap:4px;max-width:min(560px,calc(100vw - 28px));padding:6px;border-radius:12px;background:color-mix(in srgb,var(--bg,#0E0D14) 85%,transparent);border:1px solid var(--line,#2A2637);backdrop-filter:blur(8px)}.rc-group{display:flex;overflow:hidden;border:1px solid var(--line,#2A2637);border-radius:8px}.rc-btn{background:transparent;border:0;border-right:1px solid var(--line,#2A2637);color:var(--muted,#948DA6);font:600 11px/1 var(--mono,ui-monospace,monospace);letter-spacing:.04em;padding:6px 9px;cursor:pointer}.rc-group .rc-btn:last-child{border-right:0}.rc-btn:hover{color:var(--ink,#ECE6D9);background:rgba(128,128,128,.14)}.rc-btn.is-active,.rc-btn[aria-pressed=true]{background:var(--accent,#6C67BD);color:var(--accent-ink,#FFFFFF)}@media(max-width:640px){.rc-panel{left:8px;right:8px;max-width:none}}</style>
+</head>
+<body>
+<nav><div class="wrap">
+ <a class="brand" href="#top"><span class="emoji">🧠</span> crie-seu-método-v7.2</a><span class="sep">|</span>
+ <span class="brandlinks"><a class="arckhe" href="https://github.com/linnoff88-dev/arckhe-crie-seu-metodo-v72" target="_blank" rel="noopener">ARCKHÉ AI</a></span>
+ <div class="links"><a class="sec" href="#oque">O que é</a><a class="sec" href="#aulas">Aulas</a><a class="sec" href="#estrutura">Estrutura</a><a class="sec" href="#guia">Uso</a><a class="sec" href="#faq">FAQ</a><span class="lang"><a class="on" href="./">PT</a><a class="" href="en/">EN</a><a class="" href="es/">ES</a></span>
+  <button class="tgl" id="themeToggle" aria-label="Alternar tema" title="Alternar tema">🌙</button>
+  <a class="btn" href="https://github.com/linnoff88-dev/arckhe-crie-seu-metodo-v72" target="_blank" rel="noopener">GitHub</a>
+ </div>
+</div></nav>
+<header class="hero" id="top"><div class="glow"></div><div class="wrap"><div>
+ <span class="chip">Curso ARCKHÉ AI</span><h1>Crie seu método v7.2</h1><p class="lead">Sete aulas práticas para vender método, não automação.</p>
+ <div class="cta"><a class="btn" href="guia">Começar</a><a class="btn ghost" href="https://github.com/linnoff88-dev/arckhe-crie-seu-metodo-v72" target="_blank" rel="noopener">GitHub</a></div>
+</div><figure><img src="assets/banner.png" alt="crie-seu-método-v7.2 — capa ARCKHÉ AI"></figure></div></header>
+<section id="oque"><div class="wrap">
+ <span class="chip">O que é</span><h2>Crie seu método</h2><p class="sub">Se a próxima IA apaga seu trabalho, você estava polindo a ferramenta. Pare de vender automação. <strong>Comece a vender método.</strong> Curso aberto e gratuito do ARCKHÉ AI em 7 aulas práticas (v7.2).</p>
+ 
+ <div class="grid g3"><div class="card"><h3>🧠 7 aulas</h3><p>Das três camadas ao critério humano.</p></div><div class="card"><h3>🛠️ Modelos para copiar</h3><p>Diagramas clicáveis e prompts reutilizáveis.</p></div><div class="card"><h3>✅ Prática verificável</h3><p>Cada aula tem “pronto quando” e teste comentado.</p></div></div>
+ 
+ 
+ 
+</div></section><section id="aulas"><div class="wrap">
+ <span class="chip">As aulas</span><h2>As 7 aulas</h2><p class="sub">O progresso fica no seu navegador.</p>
+ 
+ 
+ <table><tr><th>#</th><th>Aula</th></tr><tr><td>1</td><td><a href="https://linnoff88-dev.github.io/arckhe-crie-seu-metodo-v72/aulas/tres-camadas/">A empresa em 3 camadas</a></td></tr><tr><td>2</td><td><a href="https://linnoff88-dev.github.io/arckhe-crie-seu-metodo-v72/aulas/assistente/">O assistente no chat</a></td></tr><tr><td>3</td><td><a href="https://linnoff88-dev.github.io/arckhe-crie-seu-metodo-v72/aulas/orquestra/">A orquestra de agentes</a></td></tr><tr><td>4</td><td><a href="https://linnoff88-dev.github.io/arckhe-crie-seu-metodo-v72/aulas/com-pincas/">Tudo com pinças</a></td></tr><tr><td>5</td><td><a href="https://linnoff88-dev.github.io/arckhe-crie-seu-metodo-v72/aulas/metodo/">Onde está o dinheiro</a></td></tr><tr><td>6</td><td><a href="https://linnoff88-dev.github.io/arckhe-crie-seu-metodo-v72/aulas/angulo/">Um ângulo do anúncio ao vendedor</a></td></tr><tr><td>7</td><td><a href="https://linnoff88-dev.github.io/arckhe-crie-seu-metodo-v72/aulas/criterio/">Critério humano</a></td></tr></table>
+ 
+ <div class="grid g2"><figure style="margin:0;border-radius:14px;overflow:hidden;border:1px solid var(--line)"><img src="assets/fig1.jpg" alt="As três camadas" loading="lazy" style="width:100%;display:block"><figcaption style="padding:10px 12px;font-size:.85rem;color:var(--mut);background:var(--card)">As três camadas</figcaption></figure><figure style="margin:0;border-radius:14px;overflow:hidden;border:1px solid var(--line)"><img src="assets/fig2.jpg" alt="O método" loading="lazy" style="width:100%;display:block"><figcaption style="padding:10px 12px;font-size:.85rem;color:var(--mut);background:var(--card)">O método</figcaption></figure></div>
+</div></section><section id="estrutura"><div class="wrap">
+ <span class="chip">Estrutura</span><h2>Arquivos do curso</h2><p class="sub">O conteúdo em JSON gera as páginas — nunca edite o HTML na mão.</p>
+ <pre>arckhe-crie-seu-metodo-v72/
+├── conteudo/{pt,en,es}/aulas/*.json
+├── aulas/<slug>/ · en/aulas/ · es/aulas/
+├── assets/img/hero/*.jpg
+└── i18n/</pre>
+ 
+ 
+ 
+ 
+</div></section><section id="guia"><div class="wrap">
+ <span class="chip">Como usar</span><h2>Começar o curso</h2><p class="sub">Abra a guia e siga as aulas.</p>
+ 
+ 
+ 
+ <div class="step"><div class="b">1</div><div><h3>Abra a guia</h3><p>Página funcional do repositório.</p><pre>https://linnoff88-dev.github.io/arckhe-crie-seu-metodo-v72/guia/</pre></div></div><div class="step"><div class="b">2</div><div><h3>Aula 1</h3><p>A empresa em 3 camadas.</p><pre>https://linnoff88-dev.github.io/arckhe-crie-seu-metodo-v72/aulas/tres-camadas/</pre></div></div><div class="step"><div class="b">3</div><div><h3>Siga as aulas</h3><p>Assistente, orquestra, pinças, dinheiro, ângulo, critério.</p><pre>aulas/tres-camadas/ → aulas/criterio/</pre></div></div><div class="step"><div class="b">4</div><div><h3>Outros idiomas</h3><p>Versões em inglês e espanhol.</p><pre>en/ · es/</pre></div></div>
+ 
+</div></section><section id="faq"><div class="wrap">
+ <span class="chip">Dúvidas</span><h2>Perguntas frequentes</h2>
+ 
+ <div class="grid g2"><div class="card"><h3>Sobre o que é?</h3><p>Vender método em vez de automação.</p></div><div class="card"><h3>Quantas aulas?</h3><p>Sete, práticas.</p></div><div class="card"><h3>É gratuito?</h3><p>Sim, curso aberto.</p></div><div class="card"><h3>Preciso programar?</h3><p>Não.</p></div><div class="card"><h3>Há tradução?</h3><p>Sim, em <code>en/</code> e <code>es/</code>.</p></div><div class="card"><h3>Posso contribuir?</h3><p>Sim, por issue ou pull request.</p></div></div>
+ 
+ 
+ 
+</div></section>
+<footer><div class="wrap"><div class="pill">ARCKHÉ AI</div><div class="pill">v7.2</div><div class="pill">guia/</div>
+ <p style="margin-top:18px">Crie seu método v7.2 · <a href="https://github.com/linnoff88-dev/arckhe-crie-seu-metodo-v72">linnoff88-dev/arckhe-crie-seu-metodo-v72</a></p></div></footer>
+<script> (function(){
+    var KEY='crie-seu-metodo-v72-theme';
+    var b=document.body, t=document.getElementById('themeToggle');
+    if(localStorage.getItem(KEY)==='light'){ b.classList.add('light'); t.textContent='☀️'; }
+    t.addEventListener('click',function(){
+      var light=b.classList.toggle('light');
+      t.textContent=light?'☀️':'🌙';
+      localStorage.setItem(KEY, light?'light':'dark');
+    });
+  })(); </script>
+<script> (function () {
+  try {
+    var DEF = { theme: 'papel', font: 'serif', fontScale: 100, lineWidth: 66 };
+    var p = {};
+    try { var raw = localStorage.getItem('arckhe.prefs');
+      if (raw) { var j = JSON.parse(raw); if (j && typeof j === 'object') p = j; } } catch (e) {}
+    var html = document.documentElement;
+    function set(k, v) { p[k] = v; try { localStorage.setItem('arckhe.prefs', JSON.stringify(p)); } catch (e) {} apply(); }
+    function apply() {
+      var t = p.theme || DEF.theme; if (t === 'dark') t = 'escuro';
+      var f = p.font || DEF.font; var s = p.fontScale || DEF.fontScale; var w = p.lineWidth || DEF.lineWidth;
+      html.setAttribute('data-theme', t);
+      try { html.style.colorScheme = (t === 'escuro') ? 'dark' : 'light'; } catch (e) {}
+      html.setAttribute('data-font', f);
+      html.setAttribute('data-fontscale', String(s));
+      html.setAttribute('data-line-width', String(w));
+      var sel = '[data-arckhe-set-theme],[data-arckhe-set-font],[data-arckhe-set-fontscale],[data-arckhe-set-linewidth]';
+      document.querySelectorAll(sel).forEach(function (b) {
+        var key, val;
+        if (b.hasAttribute('data-arckhe-set-theme')) { key = 'theme'; val = b.getAttribute('data-arckhe-set-theme'); }
+        else if (b.hasAttribute('data-arckhe-set-font')) { key = 'font'; val = b.getAttribute('data-arckhe-set-font'); }
+        else if (b.hasAttribute('data-arckhe-set-fontscale')) { key = 'fontScale'; val = b.getAttribute('data-arckhe-set-fontscale'); }
+        else { key = 'lineWidth'; val = b.getAttribute('data-arckhe-set-linewidth'); }
+        var cur = p[key] != null ? String(p[key]) : String(DEF[key]);
+        if (key === 'theme' && cur === 'dark') cur = 'escuro';
+        var on = cur === String(val);
+        b.setAttribute('aria-pressed', on ? 'true' : 'false');
+        b.classList.toggle('is-active', on);
+      });
+    }
+    document.addEventListener('click', function (e) {
+      var b = e.target.closest('[data-arckhe-set-theme],[data-arckhe-set-font],[data-arckhe-set-fontscale],[data-arckhe-set-linewidth]');
+      if (!b) return;
+      if (b.hasAttribute('data-arckhe-set-theme')) set('theme', b.getAttribute('data-arckhe-set-theme'));
+      else if (b.hasAttribute('data-arckhe-set-font')) set('font', b.getAttribute('data-arckhe-set-font'));
+      else if (b.hasAttribute('data-arckhe-set-fontscale')) set('fontScale', +b.getAttribute('data-arckhe-set-fontscale'));
+      else set('lineWidth', +b.getAttribute('data-arckhe-set-linewidth'));
+    });
+    apply();
+  } catch (err) {}
+})(); </script>
+</body>
+</html>

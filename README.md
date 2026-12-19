@@ -1,4 +1,4 @@
-[![arckhe-crie-seu-metodo-v72 — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-crie-seu-metodo-v72/)
+[![arckhe-crie-seu-metodo-v72 — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-crie-seu-metodo-v72/guia/)
 
 # Crie seu método
 
@@ -6,9 +6,9 @@
 
 Curso aberto e gratuito do ARCKHÉ AI em 7 aulas práticas, no formato ARCKHÉ AI Learning v7.2, em português, inglês e espanhol.
 
-- PT: https://linnoff88-dev.github.io/arckhe-crie-seu-metodo-v72/
-- EN: https://linnoff88-dev.github.io/arckhe-crie-seu-metodo-v72/en/
-- ES: https://linnoff88-dev.github.io/arckhe-crie-seu-metodo-v72/es/
+- PT: https://linnoff88-dev.github.io/arckhe-crie-seu-metodo-v72/guia/
+- EN: https://linnoff88-dev.github.io/arckhe-crie-seu-metodo-v72/guia/en/
+- ES: https://linnoff88-dev.github.io/arckhe-crie-seu-metodo-v72/guia/es/
 
 ## As aulas
 
@@ -33,16 +33,16 @@ python3 validar.py --links
 
 ## Mais no ARCKHÉ AI
 
-- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-crie-seu-metodo-v72/)
-- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-crie-seu-metodo-v72/)
-- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-crie-seu-metodo-v72/)
+- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-crie-seu-metodo-v72/guia/)
+- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-crie-seu-metodo-v72/guia/)
+- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-crie-seu-metodo-v72/guia/)
 
 ---
 
 ## English
 
-**If the next AI wipes out your work, you were polishing the tool.** A free 7-lesson ARCKHÉ AI course on running a company with agents and packaging a repeatable method: https://linnoff88-dev.github.io/arckhe-crie-seu-metodo-v72/en/
+**If the next AI wipes out your work, you were polishing the tool.** A free 7-lesson ARCKHÉ AI course on running a company with agents and packaging a repeatable method: https://linnoff88-dev.github.io/arckhe-crie-seu-metodo-v72/guia/en/
 
 ## Español
 
-**Si la próxima IA borra tu trabajo, estabas puliendo la herramienta.** Curso gratuito de ARCKHÉ AI en 7 clases para gestionar la empresa con agentes y empaquetar un método repetible: https://linnoff88-dev.github.io/arckhe-crie-seu-metodo-v72/es/
+**Si la próxima IA borra tu trabajo, estabas puliendo la herramienta.** Curso gratuito de ARCKHÉ AI en 7 clases para gestionar la empresa con agentes y empaquetar un método repetible: https://linnoff88-dev.github.io/arckhe-crie-seu-metodo-v72/guia/es/
